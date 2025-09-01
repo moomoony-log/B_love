@@ -1,0 +1,13 @@
+ /* Imporation des dependances */
+ @import url('component/input.css');
+ @import url('component/button.css');
+ @import url('component/img.css');
+
+ @keyframes text{
+    0%{
+        transform: translateX(100%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+ }

@@ -1,0 +1,55 @@
+-----------------Projet B-love------------------------
+v1.0.0
+- Admin(Moi)
+  - Compte admin
+  - Gère tout(trafic, utilisateurs, client, etc)
+- Utilisateurs
+  - Compte users
+  ? Creer sa rubrique d'abonnement
+    - Frequence(Weekend, Nb de jrs etc)
+  - Publication 
+    - Lieu 
+    - Ville
+    - Quartier
+    - A propos annonce
+    - Titre
+    - Description
+    - Age
+    - Sexe
+    - Client acceptés
+      - Se deplace | reçoit | les 2
+    - Photos (max 10 photos)
+    - Infos personnels
+    - Pseudonyme
+    - Contact
+      - Appel | Whatsapp 
+    - Menu boost v1.2.0
+ - Consultations des infos
+ - Voir postes
+    - Infos posts
+      - Titre
+      - Age
+      - Localisation
+      - Tarif 
+      - Supprimer
+      - Modifier
+    ? Booster
+ - Statistiques
+    - 5 Meilleurs profils actuels
+    - Nb de visite
+    - Nb de contact
+    - Nb de signalement
+ - Voir infos 
+    - Pseudonyme
+    - Contact
+    - Position
+    - Age
+    - Acceptation maps
+    - Grille tarifaire
+- Client
+  - Voir postes utilisateurs
+  - Barre de recherches
+  - Scanne par maps dans son rayon
+    - Profil utilisateurs
+
+  https://pigier.mooc-foad.com/login/index.php?anchor=&logintoken=LUOnJ8j6W9hADhAAoezKaQuvnrdS0Dxh&username=moumouni&password=27234600
